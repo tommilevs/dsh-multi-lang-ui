@@ -61,12 +61,12 @@
     "prepack": "node scripts/embed-multilang.mjs && node --test && node scripts/validate-locales.mjs"
   },
   "devDependencies": {
-    "terser": "^5.51.2"
+    "terser": "^5.51.4"
   },
   "dependencies": {
-    "@deepseek-ai/schemastery": "^3.18.1",
-    "@modelcontextprotocol/sdk": "^1.30.1",
-    "zod": "^4.6.5"
+    "@deepseek-ai/schemastery": "^3.19.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.1",
